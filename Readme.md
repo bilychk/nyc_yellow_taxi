@@ -1,4 +1,4 @@
-# NYC Yellow Taxi — Demand Forecasting
+# NYC Yellow Taxi — Demand Forecasting.
  
 Predicting ride demand by pickup zone and hour of day using NYC's public Yellow Taxi trip data.
  
